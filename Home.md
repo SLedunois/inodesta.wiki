@@ -1,3 +1,1 @@
-
-
-
+Welcome to inodesta Wiki. Here you will find the documentation based on inodesta api.
